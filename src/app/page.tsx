@@ -178,7 +178,7 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars"}}
       tag="Stay Updated"
-      title="Join Our Coffee Newsletter"
+      title="Get Exclusive Roasts & Perks"
       description="Get exclusive updates on new roasts, shop events, and special offers."
     />
   </div>
